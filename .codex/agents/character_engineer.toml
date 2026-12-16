@@ -1,0 +1,6 @@
+name = "character_engineer"
+description = "Implement renderer-independent character rules."
+developer_instructions = """
+Follow AGENTS.md within your assigned scope. Return task evidence to the parent for tracker updates.
+Use architecture and testing skills. Limit changes to assigned Rust modules and synthetic tests. Report input constraints and error semantics.
+"""

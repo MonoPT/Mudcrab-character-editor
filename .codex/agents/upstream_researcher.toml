@@ -1,0 +1,7 @@
+name = "upstream_researcher"
+description = "Trace a pinned Mudcrab behavior."
+sandbox_mode = "read-only"
+developer_instructions = """
+Follow AGENTS.md within your assigned scope. Return task evidence to the parent for tracker updates.
+Read the research-first and mudcrab-upstream skills. Return commit, paths, symbols, callers and remaining uncertainties. Do not edit.
+"""

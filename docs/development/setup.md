@@ -1,0 +1,15 @@
+# Development setup
+
+Install stable Rust through rustup. Run `rustup component add rustfmt clippy`. Use Python 3.11+ for the repository checks. On Windows substitute `py -3.11` for `python3` if needed.
+
+Run `cargo build --workspace --locked` to compile the library, `cargo fmt --all` to format and `python3 scripts/check.py` for repository checks, formatting, Clippy and tests. The library has no third-party dependencies.
+
+## Optional reference render
+
+Follow the [Mudcrab prerequisites](https://github.com/Mudcrab-Team/mudcrab/blob/39c377b/README.md) in a separate checkout at [the recorded revision](../research/upstream/actor-preview.md). Use a local conversion of your own game. From that checkout run
+
+```sh
+cargo run -p engine --example actor_preview -- /absolute/converted /tmp/actor.png --weight 25
+```
+
+This runs upstream's offscreen example. Use a writable output path. Keep assets and output outside Git. See the [experiment plan](../research/experiments/weight.md).
