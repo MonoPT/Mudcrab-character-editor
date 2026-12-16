@@ -16,3 +16,4 @@ With [just](https://just.systems/) installed, use `just build`, `just fmt` and `
 - [Editor milestones](docs/proposals/editor.md)
 - [Upstream findings](docs/research/upstream/actor-preview.md)
 - [Compatibility](docs/compatibility/matrix.md)
+- [TRI reader research and proposed Rust contract](docs/research/upstream/tri.md)
