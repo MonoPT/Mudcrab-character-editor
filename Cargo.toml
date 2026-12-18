@@ -1,6 +1,7 @@
 [workspace]
 resolver = "2"
 members = [
+    "crates/character-bevy",
     "crates/character",
     "crates/tri",
     "crates/converter",
@@ -20,6 +21,8 @@ license = "GPL-3.0-or-later"
 
 [workspace.dependencies]
 # Engine & Rendering
+bevy_asset = "0.19.0"
+bevy_mesh = "0.19.0"
 # Preserve Bevy's default capabilities while replacing its vulnerable Rust Zstd decoder.
 # Recheck this feature expansion when upgrading Bevy.
 bevy = { version = "0.19.0", default-features = false, features = [

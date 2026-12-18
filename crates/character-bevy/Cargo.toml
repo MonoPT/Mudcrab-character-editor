@@ -1,0 +1,14 @@
+[package]
+name = "mudcrab-character-bevy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+mudcrab-character = { path = "../character" }
+bevy_mesh.workspace = true
+bevy_asset.workspace = true
+
+[lints]
+workspace = true

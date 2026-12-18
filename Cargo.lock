@@ -4547,6 +4547,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "mudcrab-character-bevy"
+version = "0.1.0"
+dependencies = [
+ "bevy_asset",
+ "bevy_mesh",
+ "mudcrab-character",
+]
+
+[[package]]
 name = "mudcrab-tri"
 version = "0.1.0"
 
