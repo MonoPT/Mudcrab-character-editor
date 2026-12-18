@@ -1,6 +1,7 @@
 [workspace]
 resolver = "2"
 members = [
+    "crates/tri-nif",
     "crates/character-bevy",
     "crates/character",
     "crates/tri",

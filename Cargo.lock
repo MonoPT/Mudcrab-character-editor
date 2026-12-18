@@ -4560,6 +4560,14 @@ name = "mudcrab-tri"
 version = "0.1.0"
 
 [[package]]
+name = "mudcrab-tri-nif"
+version = "0.1.0"
+dependencies = [
+ "mudcrab-character",
+ "project-wormhole-nif",
+]
+
+[[package]]
 name = "munge"
 version = "0.4.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
