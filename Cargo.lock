@@ -4540,6 +4540,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "mudcrab-character"
+version = "0.1.0"
+dependencies = [
+ "mudcrab-tri",
+]
+
+[[package]]
 name = "mudcrab-tri"
 version = "0.1.0"
 
