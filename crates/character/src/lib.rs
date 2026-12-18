@@ -40,3 +40,6 @@ mod tests {
         }
     }
 }
+
+pub mod morph;
+pub use mudcrab_tri as tri;

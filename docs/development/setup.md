@@ -2,7 +2,7 @@
 
 Install stable Rust through rustup. Run `rustup component add rustfmt clippy`. Use Python 3.11+ for the repository checks. On Windows substitute `py -3.11` for `python3` if needed.
 
-Run `cargo build --workspace --locked` to compile the library, `cargo fmt --all` to format and `python3 scripts/check.py` for repository checks, formatting, Clippy and tests. The library has no third-party dependencies.
+Run `cargo build --workspace --locked` to compile the library, `cargo fmt --all` to format and `python3 scripts/check.py` for repository checks, formatting, Clippy and tests. The TRI and character libraries use only Rust and each other. The mesh adapter downloads Bevy mesh and asset dependencies on first build. See [integration checks](tri.md) for the separate NIF adapter.
 
 ## Optional reference render
 

@@ -1,6 +1,6 @@
-# Proposed Rust TRI reader
+# Rust TRI reader
 
-Based on [two pinned implementations](../research/upstream/tri.md). Start with a renderer-independent, read-only FRTRI003 parser. Follow with body data. No writer, slider semantics or mesh conversion in this layer.
+Based on [two pinned implementations](../research/upstream/tri.md). The renderer-independent decoder is read-only. No writer, slider semantics or mesh conversion in this layer.
 
 ## Input and ownership
 
@@ -23,7 +23,7 @@ Reject quads and unsupported nonzero unknown sections before using triangle offs
 1. V base positions then A additional positions, each three f32.
 2. T triangles of three u32 vertex indices, U pairs of f32 texture coordinates, then T triples of u32 texture indices. Do not assume U equals V. Treat T greater than zero with U zero as unsupported until a fixture establishes the indexing convention.
 3. D dense targets. Read a u32 byte length including a final NUL, the name bytes, one f32 scale and V triples of i16. Reject empty, unterminated or internally terminated names. Each delta is scale times the signed triple.
-4. M modifiers. Read the same counted name, a u32 count and that many u32 vertex indices. Consume one additional position per index across blocks. Convert each absolute point to a delta by subtracting its indexed base. Require exactly A points consumed. Test this separately before enabling modifiers. An initial dense-only implementation must reject nonzero M or A explicitly.
+4. M modifiers. Read the same counted name, a u32 count and that many u32 vertex indices. Consume one additional position per index across blocks. Convert each absolute point to a delta by subtracting its indexed base. Require exactly A points consumed. The modifier pool is checked separately from dense targets.
 
 ## Body TRI (TRIP)
 

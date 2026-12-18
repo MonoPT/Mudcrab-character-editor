@@ -1,6 +1,6 @@
 # TRI readers compared
 
-Source review and [synthetic probe](../experiments/tri.md), 2026-12-16. The [Rust contract](../../specifications/tri.md) is proposed.
+Source review and [synthetic probe](../experiments/tri.md), 2026-12-16. The [Rust contract](../../specifications/tri.md) describes the implemented subset.
 
 ## PyNifly
 
