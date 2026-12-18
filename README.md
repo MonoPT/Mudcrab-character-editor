@@ -218,3 +218,5 @@ _The Elder Scrolls V: Skyrim_ to extract game data.
 "The Elder Scrolls" and "Skyrim" are registered trademarks of Bethesda Softworks / ZeniMax Media.
 All trademarks are the property of their respective owners and are used strictly under nominative
 fair use for compatibility description. Read the full statement in [LEGAL.md](LEGAL.md).
+
+See [Character Editor](EDITOR.md) for the editor crates and development commands.

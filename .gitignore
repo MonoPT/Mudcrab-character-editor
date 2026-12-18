@@ -39,9 +39,10 @@ transformed_data/
 mod_cache/
 /extracted/
 
-# Local agent files stay private. Project skills in .agents/skills are tracked.
+# Local agent files stay private except project skills and editor tasks.
 .agents/*
 !.agents/skills/
+!.agents/tasks/
 # Shared local storage (builds, packs, scratch, evidence)
 /.mudcrab-local/
 
@@ -50,3 +51,18 @@ mod_cache/
 /docs/data-inventory/inventory.json
 /docs/data-inventory/report.md
 /tools/world_data_inventory/reviewed-sources.json
+
+# Editor builds and private fixtures
+/build/
+/dist/
+/local/
+/assets/
+.godot/
+__pycache__/
+*.[eE][sS][mMpPlL]
+*.tri
+*.glb
+*.ktx2
+*.db
+*.jslot
+*.png
